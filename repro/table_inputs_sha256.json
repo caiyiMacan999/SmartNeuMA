@@ -1,0 +1,14 @@
+{
+  "results/summary.csv": "9adaf050358aa9a2fa739d6ef422153f232026e7455532e4344a1d6ac90a4d16",
+  "results/training.csv": "61c5df4afa60a14efbf013ac38f84eae7d50c770c2e0adf0a0860809614afdd9",
+  "supplement_trf_results/summary.csv": "754a171ee20ea50b6e34376acb4731b4c34aa4b04a333cfe52d71b6fc0e83d02",
+  "supplement_simple_results/summary.csv": "dc0c412881d909a48e29b9a61abe73d4e8681e9e206329e28b0489c723c2daff",
+  "supplement_ablation_results/summary.csv": "07d70d5126d1211a08bd386e00fee6faa470081779ed15cd1beacf853ba17ccf",
+  "supplement_statistics_results/paired_sensitivity.csv": "15149638768d77f3323b900ff32eaa0cd9d918aebf0ad96300d020aba515c99e",
+  "supplement_layouts_results/summary.csv": "eacb32c1605a17542cf70ca541405bbb2d902108c1b027146b953152078b7c93",
+  "supplement_gradients_results/gradient_summary.csv": "d34fdfda3fad0beb88494f85a93df1a4e075e77935402222b69f2ff2129529ef",
+  "results/family_fits.csv": "86cd02007cd735b0bee06b1fe17e45a4a81f01408b7b487a81ccc5448cf8631a",
+  "results/external.csv": "bb0a98b481b73c85eec2464ad48c504707b1713b50c43a04bdd207bdc9318f63",
+  "supplement_ablation_results/training.csv": "4e086f5870ba6e01ff67d3759894ae1bce1b23cb31b0b3afbc68684927a53014",
+  "supplement_simple_results/training.csv": "08839fe1b202579510fdc30254c3207460c364f789545768160ea600ffd6bf48"
+}

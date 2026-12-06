@@ -1,0 +1,12 @@
+{
+  "figures_final/Fig02_reconstruction.pdf": "7e46bac85c64303c8c7b402dd1d66be1dfdcb8a7833a31fed0cac0aa2775b62c",
+  "figures_final/Fig03_noise_statistics.pdf": "e4ecd5ad1721c2f29ef85c58f49ef1756ba40b9cae063b13c80b75d790061c74",
+  "figures_final/Fig04_accuracy_latency.pdf": "8288107501fbbdddd668d00d95710ca948c320dceaa8ec51efdc6d4f0437fe61",
+  "figures_final/Fig05_ablation.pdf": "39e63c0fcfd0c67dcc1aec5b52fe622c5505f092fcd996a9b32fb360bcbc3e00",
+  "figures_final/Fig07_model_mismatch.pdf": "79a0ddc6d659fa23a9d9d54b3b68024f2a71504debaaed67c5d0c2331f5ec0a5",
+  "figures_final/Fig08_external.pdf": "de3c67fe4edb1bfcd40e34e4ec38e61b6d4935ba4167e6516f235eb4764556d8",
+  "figures_final/Fig09_biaxial_extension.pdf": "989e67b7991bbda99d5989945c3c020cb0628a11a43f4d578ec84a2155e6af67",
+  "figures_final/Fig10_crimp_generator.pdf": "e20f552f4e2349060ec8fc85454a2e39e49d882cbeb3350b396ff73dd06e03c4",
+  "figures_final/FigS01_gradients.pdf": "ca928b2c9b8bbeb5b36457ff2d7bc24e583c6ec7ec26f5f9b75369f02ac5114c",
+  "figures_final/FigS02_latents_point_errors.pdf": "f1cae6c8a739e56afb378721d09cb6e6e5bd4ba0c1320291847edafce4343771"
+}

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software or benchmark data, please cite this version and the accompanying paper when its bibliographic details are available. See LICENSE_SCOPE.md for licensing and third-party attribution."
+title: "SmartNeuMA: reproducibility code and benchmark data"
+authors:
+  - name: "SmartNeuMA contributors"
+version: "1.0.0"
+type: software
+keywords:
+  - physics-guided machine learning
+  - sparse force-displacement curve reconstruction
+  - hard structural constraints
+  - reproducibility

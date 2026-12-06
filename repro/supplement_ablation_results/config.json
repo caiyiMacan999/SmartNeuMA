@@ -1,0 +1,82 @@
+{
+  "dataset_sha256": "73f5f628b3a29b74f1c36be75d1f1857e313017f7aae7a39d11fd0fb692c9ee5",
+  "benchmark_sha256": "1c6fb67d1a27d131e2dc0c696c06d1e792be7072e956becaf460077e5a8bcc00",
+  "script_sha256": "868ba069a3d15862a31331d5f184ee33bd93518bea7f59d79ba828fadc70666e",
+  "seeds": [
+    13,
+    29,
+    43,
+    67,
+    89
+  ],
+  "mask": [
+    2,
+    6,
+    10,
+    14
+  ],
+  "torch": "2.8.0+cpu",
+  "threads": 1,
+  "training_noise": 0.1,
+  "steps": 450,
+  "batch": 96,
+  "learning_rate": 0.002,
+  "specs": [
+    [
+      "hard",
+      "hard",
+      false,
+      0.0
+    ],
+    [
+      "compact_shared3",
+      "shared3",
+      true,
+      0.0
+    ],
+    [
+      "compact_soft05",
+      "soft3",
+      true,
+      0.5
+    ],
+    [
+      "shared3",
+      "shared3",
+      false,
+      0.0
+    ],
+    [
+      "soft001",
+      "soft3",
+      false,
+      0.01
+    ],
+    [
+      "soft01",
+      "soft3",
+      false,
+      0.1
+    ],
+    [
+      "soft05",
+      "soft3",
+      false,
+      0.5
+    ],
+    [
+      "soft1",
+      "soft3",
+      false,
+      1.0
+    ],
+    [
+      "soft10",
+      "soft3",
+      false,
+      10.0
+    ]
+  ],
+  "checkpoint": "Within each preset weight: lowest matching sparse validation objective; no test selection of lambda.",
+  "quick": false
+}

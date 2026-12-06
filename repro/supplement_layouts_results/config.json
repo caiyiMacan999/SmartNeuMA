@@ -1,0 +1,63 @@
+{
+  "seeds": [
+    13,
+    29,
+    43
+  ],
+  "sigmas": [
+    0.1,
+    0.4
+  ],
+  "layouts": {
+    "four": [
+      2,
+      6,
+      10,
+      14
+    ],
+    "two": [
+      6,
+      14
+    ],
+    "eight": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14
+    ],
+    "early4": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "late4": [
+      11,
+      12,
+      13,
+      14
+    ]
+  },
+  "common_indices_zero_based": [
+    5,
+    7,
+    9
+  ],
+  "common_d": [
+    0.06,
+    0.08,
+    0.1
+  ],
+  "dataset_sha256": "73f5f628b3a29b74f1c36be75d1f1857e313017f7aae7a39d11fd0fb692c9ee5",
+  "split_sha256": "293c4fa8e33b4cd3755699c91ee6ea612d26166122a2ed42622941ea8a22ac96",
+  "benchmark_sha256": "1c6fb67d1a27d131e2dc0c696c06d1e792be7072e956becaf460077e5a8bcc00",
+  "prior_scores_sha256": "364adf12b83d32f25eaa628e756305dad73094cb9d213977ec2e8e3ddf60ddd4",
+  "script_sha256": "08ed33ac0e4c6e37e5413de26c640ac5e599abbc6fbf828f4c9fe6919d8b93c5",
+  "torch": "2.8.0+cpu",
+  "numpy": "2.0.2",
+  "scope": "Same fixed test curves and noise draws; common held-out coordinates primary, all 15 points secondary; layout-specific hidden scores not directly comparable. PCHIP uses existing monotone projection and clamps beyond last observation."
+}

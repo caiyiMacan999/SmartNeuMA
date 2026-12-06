@@ -1,0 +1,16 @@
+{
+  "inputs": {
+    "benchmark.py": "1c6fb67d1a27d131e2dc0c696c06d1e792be7072e956becaf460077e5a8bcc00",
+    "benchmark_verified.zip": "2a8d795d8cbfe2a8e267224d7097f5d933b6e7761e2c67ae3245d76a8508f743",
+    "diagnostics_verified.zip": "1b4a67f36a5e8252acb53471e0a0df69e34f0a0284387e5b52a466a52ded6414"
+  },
+  "n": 200,
+  "seeds": [
+    13,
+    29,
+    43,
+    67,
+    89
+  ],
+  "scope": "Full-information reference, not sparse prediction error; no additive RMS decomposition"
+}

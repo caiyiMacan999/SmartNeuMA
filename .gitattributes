@@ -1,0 +1,2 @@
+# Frozen scientific assets use byte-level hashes; do not normalize line endings.
+* -text

@@ -1,0 +1,54 @@
+{
+  "dataset_sha256": "73f5f628b3a29b74f1c36be75d1f1857e313017f7aae7a39d11fd0fb692c9ee5",
+  "benchmark_sha256": "1c6fb67d1a27d131e2dc0c696c06d1e792be7072e956becaf460077e5a8bcc00",
+  "script_sha256": "107bf59f37f6cee9605d4694060a1aed232f83bbc0a7c3f340ac5004a92062e3",
+  "python": "3.9.25 (main, Nov  3 2025, 22:44:01) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "processor": "AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD",
+  "numpy": "2.0.2",
+  "pandas": "2.3.3",
+  "scipy": "1.13.1",
+  "torch": "2.8.0+cpu",
+  "threads": 1,
+  "seeds": [
+    13,
+    29,
+    43,
+    67,
+    89
+  ],
+  "test_count": 200,
+  "observation_indices": [
+    2,
+    6,
+    10,
+    14
+  ],
+  "observation_coordinates": [
+    0.03,
+    0.07,
+    0.11,
+    0.15
+  ],
+  "fixed_start": [
+    45.0,
+    0.06
+  ],
+  "multi_starts": [
+    [
+      12,
+      0.02
+    ],
+    [
+      45,
+      0.06
+    ],
+    [
+      110,
+      0.09
+    ]
+  ],
+  "warmup_per_method_per_condition": 20,
+  "timing_order_seed": 305,
+  "note": "Solver success means termination criterion met, not proof of global optimality. Neural solver fields are not applicable."
+}

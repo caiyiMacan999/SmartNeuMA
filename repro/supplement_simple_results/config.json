@@ -1,0 +1,27 @@
+{
+  "dataset_sha256": "73f5f628b3a29b74f1c36be75d1f1857e313017f7aae7a39d11fd0fb692c9ee5",
+  "benchmark_sha256": "1c6fb67d1a27d131e2dc0c696c06d1e792be7072e956becaf460077e5a8bcc00",
+  "script_sha256": "926b11784489f064805be6061490d76b2d3ffac2a6ac738b8fadba1a9009efaf",
+  "seeds": [
+    13,
+    29,
+    43,
+    67,
+    89
+  ],
+  "mask": [
+    2,
+    6,
+    10,
+    14
+  ],
+  "torch": "2.8.0+cpu",
+  "threads": 1,
+  "training_noise": 0.1,
+  "affine_steps": [
+    450,
+    2000
+  ],
+  "dense_ridge": "Privileged dense clean labels in training and validation; not a matched sparse-only comparison.",
+  "quick": false
+}

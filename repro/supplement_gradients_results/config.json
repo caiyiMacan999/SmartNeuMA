@@ -1,0 +1,23 @@
+{
+  "dataset_sha256": "73f5f628b3a29b74f1c36be75d1f1857e313017f7aae7a39d11fd0fb692c9ee5",
+  "benchmark_sha256": "1c6fb67d1a27d131e2dc0c696c06d1e792be7072e956becaf460077e5a8bcc00",
+  "script_sha256": "ff9ed84fa03cd46e06fe82a811cc26d1fb4cd2a7a4de94aefc5fa31527d93cc2",
+  "seeds": [
+    13,
+    29,
+    43,
+    67,
+    89
+  ],
+  "steps": 450,
+  "training_noise": 0.1,
+  "mask": [
+    2,
+    6,
+    10,
+    14
+  ],
+  "threads": 1,
+  "torch": "2.8.0+cpu",
+  "note": "Gradient norms depend on parameterization and scaling; negative cosine indicates opposing encoder gradient components, not proof of optimization failure."
+}

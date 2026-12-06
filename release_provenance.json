@@ -1,0 +1,166 @@
+{
+  "original_archives": {
+    "benchmark_verified.zip": "2a8d795d8cbfe2a8e267224d7097f5d933b6e7761e2c67ae3245d76a8508f743",
+    "diagnostics_verified.zip": "1b4a67f36a5e8252acb53471e0a0df69e34f0a0284387e5b52a466a52ded6414",
+    "external_verified.zip": "12cc6c2ef5d70d1e52f1fc1574b5c252b311609a3ed92aafa73111f2e19a6244",
+    "report_verified.zip": "043a318f49df1ddbf36c5e4a547503a279fa826474d7e91259c4d8cd376c40b6",
+    "supplement_statistics_verified.zip": "0329db4aeb6359688c99e0302204444744c8bde0a6d4b92dae8f227f00e0270f",
+    "supplement_structured_verified.zip": "77fc0a0fa8128429a4f666b346c82bb3a95d6345a876c4f92e3314568a54ab77",
+    "final_tables_verified.zip": "34f10b2218f0ab9cb651cec1fd7f85b5fcbea027189195f5bf47a08a41904f23",
+    "e08_membrane_pilot_verified.zip": "ce88ad34da320b26f436fc83bcf81c2ec97a920cd771c6ca64426fda3bb383e6",
+    "e08_membrane_dataset_verified.zip": "c92df8ebf3309d0cacf0b9b7a302c53ace935b47dbe5a821b036d2fbbdc48c03",
+    "e08_membrane_train_verified.zip": "58f97f9e37324afc2e76bb63effebe58df9ce9f003196a2b8b339f31108492c8",
+    "e08_membrane_budget_verified.zip": "e488447dfe7c8e4a9dbe8534d9188d647f24fb4d0d2265acc17127274e7a4fbf",
+    "e09_crimp_pilot_verified.zip": "8d614703e3736b82823448501d768b16612e85e08943f7c0d9c66100790d0e20",
+    "e09_crimp_train_verified.zip": "a4645570fa18cbb81786e6634fca3be4b469405d0ac421d97225f4205f306b5c"
+  },
+  "report_release_archive_sha256": "cd37841aecf09e7fb61fa386bc3f88f98ce43be53f6ce3c8532ed98b5c2b8b49",
+  "report_retained_members": {
+    "summary.csv": "9adaf050358aa9a2fa739d6ef422153f232026e7455532e4344a1d6ac90a4d16",
+    "seed_means.csv": "0f46c6baf57490bb5af6702b16b18e771d9f97eb729430d878295b79a17e1e0a",
+    "paired.csv": "4b026e932c8529606dce36ed34a6de8192f8caf65aa2765ff09319c9d3a7d7f0",
+    "conditioning.csv": "e121632e565fcdb1c7645a6da3845baaba92242808f7d9460aaee088c6bd12eb"
+  },
+  "omitted": [
+    {
+      "path": "aligned_fiber.xlsx",
+      "sha256": "408bf3d5c50a3062c9371c0a238deba65d13fc260a42bb67c824d33bb817cc28",
+      "reason": "third-party source or coordinate-level derived data; obtain/recompute locally"
+    },
+    {
+      "path": "results/external_profiles.npz",
+      "sha256": "07dc57c6c847be2a3eb33ed80b1f6d8dce4b241695d3bc542e5fdd4be545f6f9",
+      "reason": "third-party source or coordinate-level derived data; obtain/recompute locally"
+    },
+    {
+      "path": "report_verified.zip::figures_verified\\Fig01_design.pdf",
+      "sha256": "00ab7f36555a357d52c5d18884108034af003d21eb683af90bf85a60f429f375",
+      "reason": "obsolete plot or log; original archive retained locally"
+    },
+    {
+      "path": "report_verified.zip::figures_verified\\Fig01_design.png",
+      "sha256": "6c899ecb8e55eada643134bc6d801b800f1d760620a30820f60f2ba905bfe522",
+      "reason": "obsolete plot or log; original archive retained locally"
+    },
+    {
+      "path": "report_verified.zip::figures_verified\\Fig02_curves.pdf",
+      "sha256": "0afea5dd559fb9aac083615af6bcb3bb6ca27ed095bdbe3c3d3a12de22a06e0f",
+      "reason": "obsolete plot or log; original archive retained locally"
+    },
+    {
+      "path": "report_verified.zip::figures_verified\\Fig02_curves.png",
+      "sha256": "d99ba53db8ec96a7603ea65d98fcd017690aec42a8de7b90cba72bb451d9aae1",
+      "reason": "obsolete plot or log; original archive retained locally"
+    },
+    {
+      "path": "report_verified.zip::figures_verified\\Fig03_errors_latents.pdf",
+      "sha256": "33826bad1f295471e62fa70a10da6147a87631d1f12ba4d3e06ee95223a49c05",
+      "reason": "obsolete plot or log; original archive retained locally"
+    },
+    {
+      "path": "report_verified.zip::figures_verified\\Fig03_errors_latents.png",
+      "sha256": "f42f57f4025caeffbe940fbb486911c510c29ab24db5e54532eb28b46f281200",
+      "reason": "obsolete plot or log; original archive retained locally"
+    },
+    {
+      "path": "report_verified.zip::figures_verified\\Fig04_external.pdf",
+      "sha256": "f54563ae9cc9cb59734766fd6bc9ad902e67168cb3ba8c475d7d305bc40ffd5e",
+      "reason": "obsolete plot or log; original archive retained locally"
+    },
+    {
+      "path": "report_verified.zip::figures_verified\\Fig04_external.png",
+      "sha256": "f4ae99cd5d6017cdd6110819ca46f6f90848a7ece062636b8456aa610f6c5124",
+      "reason": "obsolete plot or log; original archive retained locally"
+    },
+    {
+      "path": "report_verified.zip::report_run.log",
+      "sha256": "f800674fe85ff4f3559a18f1ffbfa49600a391d8eee1d36f354f46a9cfa3fac0",
+      "reason": "obsolete plot or log; original archive retained locally"
+    },
+    {
+      "path": "file_inventory.tsv",
+      "sha256": "8cdbf9c57cd7f16e547b432f0056d85f0e02bea5bdc8293ff4557303c872a24d",
+      "reason": "internal, superseded, or external coordinate/fit material"
+    },
+    {
+      "path": "fix_step10_1.py",
+      "sha256": "b59f9c681575a42418ce90386ba9674616ca267db5930047e13a19185812652a",
+      "reason": "internal, superseded, or external coordinate/fit material"
+    },
+    {
+      "path": "repro/draw_final_figures.py",
+      "sha256": "5dfcf44e8547f810b0de6f4b3525b873e52ee558243b7a2eb911a840729e9588",
+      "reason": "internal, superseded, or external coordinate/fit material"
+    },
+    {
+      "path": "repro/draw_figure01.py",
+      "sha256": "a4bcfea1a2a8ec66300ed3095cd9e23cc79bff9830ab00d6d8f6ef9454788e9a",
+      "reason": "internal, superseded, or external coordinate/fit material"
+    },
+    {
+      "path": "repro/r7_external_family_results.csv",
+      "sha256": "a40f459bd90297aa3df7c432e6b9a58b0e5601ec6a0928e8281d10e9501b3cbe",
+      "reason": "internal, superseded, or external coordinate/fit material"
+    },
+    {
+      "path": "published_figures/Fig08_external.pdf",
+      "sha256": "de3c67fe4edb1bfcd40e34e4ec38e61b6d4935ba4167e6516f235eb4764556d8",
+      "reason": "internal, superseded, or external coordinate/fit material"
+    }
+  ],
+  "external_score_sha256": "54f5d0e983a5127af939f85f88ecc225ea7851cb6ee904b3a6e7d68c2f193b51",
+  "note": "Original hashes are provenance, not claims that filtered archive is identical. No scientific data changed. Original archives remain with authors.",
+  "modified_scripts": {
+    "repro/update_e07_publication_STEP09_4.py": {
+      "previous_sha256": "0a3b1f881384512c74283c9f14633f0ae88a3c33093412a026801231f54f5aa2",
+      "release_sha256": "3378904aa463f6e4eca6f446c386a58e2e3d68fc6e33acafa3df802aa0a555cd"
+    },
+    "repro/draw_final_figures_STEP09_4.py": {
+      "previous_sha256": "e9439848f97ec881948750245a6ee1e7be58c343df3a1ab433901effd1fdc619",
+      "release_sha256": "78e0219f8378be2436d35d52d9f7d624c33ef96336c23d4401c8dd74b81b6ad5"
+    },
+    "repro/r7_external_family_diagnostic.py": {
+      "previous_sha256": "0d03a595e580eae2be8e0447563cba56f0edcb194deb84bd946fd4def03ca5ab",
+      "release_sha256": "0a1de2b2027cea87bd51fcf6bf60209845e305c43e1a0bf9f6886c1004459273"
+    },
+    "repro/report.py": {
+      "previous_sha256": "1cd4967a78525c0ef51e4d7e8b298fec5e827f940721433c4b2853f2666cadda",
+      "release_sha256": "5986c3aa8c4314e63916e5feac0adcc75f64bf194c1c60aedf77232f49305297"
+    },
+    "reproduce_figures.py": {
+      "previous_sha256": "dc58899b19ffff8665418ddba287f553674825a39406b52978015ca5d82519e7",
+      "release_sha256": "a48fb4ae0fb973ffa81d461640261493c5138654b7d7d210d5ec2f0ea6e3507c"
+    },
+    "verify_package.py": {
+      "previous_sha256": "4c6fa546e313f950c87944f50bf58ecba9a60d134edc2f1c8771639ace22b3d0",
+      "release_sha256": "4c6fa546e313f950c87944f50bf58ecba9a60d134edc2f1c8771639ace22b3d0"
+    }
+  },
+  "reconstructed_figures": {
+    "Fig01_architecture.pdf": "New editable final-layout reconstruction from exact manuscript schematic; not recovered historical source.",
+    "Fig06_layout_identifiability.pdf": "New final-layout reconstruction from frozen summary.csv and conditioning.csv, using original plotting logic."
+  },
+  "report_optional_external_fix": {
+    "original_sha256": "5986c3aa8c4314e63916e5feac0adcc75f64bf194c1c60aedf77232f49305297",
+    "release_sha256": "697336a6e3984e5615a6986017a2a1e039dfc676795d87cc937350dff89c3e80",
+    "change": "Guard optional final console print. No numerical changes."
+  },
+  "github_release_v1_0_0": {
+    "baseline_zip_sha256": "952f1e97c03c3fe73dbea10336f7de64d9f675ba359c126e443e7deb1552c77f",
+    "baseline": "STEP10.4D validated distribution",
+    "changed_metadata": [
+      "README.md",
+      ".gitignore",
+      "release_provenance.json",
+      "SHA256.json"
+    ],
+    "added_metadata": [
+      "LICENSE",
+      "DATA_LICENSE.md",
+      "LICENSE_SCOPE.md",
+      "CITATION.cff",
+      "RELEASE_NOTES.md"
+    ],
+    "scope": "Author-authorized software MIT and author-owned synthetic data/numerical results CC BY 4.0; no new third-party license. Publication, URL and tag not asserted. No experimental code or frozen asset changes."
+  }
+}

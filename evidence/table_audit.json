@@ -1,0 +1,95 @@
+{
+  "status": "PASS",
+  "tables": 28,
+  "numerical_entries": 2108,
+  "core": {
+    "cells": 1173,
+    "tables": 14,
+    "fresh_timing_not_gated": 20,
+    "mismatches": 0,
+    "status": "PASS"
+  },
+  "extensions": {
+    "table_entries": 703,
+    "tables": 10,
+    "table_mismatches": 0,
+    "origin_excluded": [
+      {
+        "model": "hard2d",
+        "paper": "7.814",
+        "recomputed": 7.813500974118769,
+        "status": "PASS"
+      },
+      {
+        "model": "learned2d",
+        "paper": "8.948",
+        "recomputed": 8.947537915836445,
+        "status": "PASS"
+      },
+      {
+        "model": "trf2d",
+        "paper": "10.603",
+        "recomputed": 10.602914365395172,
+        "status": "PASS"
+      },
+      {
+        "model": "huber_trf2d",
+        "paper": "10.541",
+        "recomputed": 10.540816666128485,
+        "status": "PASS"
+      },
+      {
+        "model": "poly_nnls",
+        "paper": "8.986",
+        "recomputed": 8.98630088668564,
+        "status": "PASS"
+      }
+    ],
+    "budget_footnotes": [
+      {
+        "solver": "trf2d",
+        "paper": [
+          "0.000212",
+          "-0.000055",
+          "0.000823"
+        ],
+        "recomputed": [
+          0.0002119670000657,
+          -5.4974635215656326e-05,
+          0.0008228982859941
+        ],
+        "status": "PASS"
+      },
+      {
+        "solver": "huber_trf2d",
+        "paper": [
+          "0.000862",
+          "0.000068",
+          "0.002339"
+        ],
+        "recomputed": [
+          0.000862349306032,
+          6.771725288316481e-05,
+          0.0023387510598097
+        ],
+        "status": "PASS"
+      }
+    ],
+    "source_sha256": {
+      "main.tex": "1f8dc9e4f1dae2a0e4824cc5abbff7b70d00e6e96077ce85e489e26d0f674a22",
+      "supplementary.tex": "67b96cf8b6066705ede371973a31a6e452f9bbe485cc15b9277714b83359116f"
+    },
+    "status": "PASS"
+  },
+  "remaining": {
+    "entries": 232,
+    "mismatches": 0,
+    "table_labels": [
+      "r2_external",
+      "r2_family",
+      "r2_gradients",
+      "r2_layout"
+    ]
+  },
+  "scope": "Printed numerical values; timing in fresh core runs is not equality-gated. Historical layout, family and external scalar evidence used for remaining tables. Not typesetting or fresh training."
+}
